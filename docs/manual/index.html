@@ -143,7 +143,7 @@
     <span class="mark">TOP40 THEORY</span>
     <h1>Timeliner<br>User Manual</h1>
     <p>Bubble-diagram timelines for taking a song apart — structure, phrasing, production, and the craft underneath.</p>
-    <div class="meta">Version 2.3 · Windows &amp; macOS · top40theory.com</div>
+    <div class="meta">Version 2.4 · Windows &amp; macOS · top40theory.com</div>
     <div class="weblinks web-only"><a href="https://github.com/asafperes-prog/timeliner-releases/releases/latest/download/Top40-Theory-Timeliner-Manual.pdf">Download the PDF</a> · <a href="../whats-new/">What's new</a></div>
   </div>
 </header>
@@ -178,8 +178,9 @@
     <h2 class="sec"><span class="idx">1.</span>Installing</h2>
     <p><strong>Windows.</strong> Run the Setup file and follow the steps. The installer can make double-clicking open files in the Timeliner: <code>.t40t</code> projects and <code>.v2t</code> Variations files are ticked; <code>.tim</code> Audio Timeliner files are unticked, so they keep opening in Audio Timeliner unless you tick that box. A last, unticked box adds the Timeliner to the <em>Open with</em> list for audio files.</p>
     <div class="note"><strong>A blue &ldquo;Windows protected your PC&rdquo; screen?</strong> The installer is signed, but Windows can still pause a newly released program before it runs. Click <em>More info</em>, then <em>Run anyway</em>.</div>
-    <p><strong>Mac.</strong> Open the <code>.dmg</code> file. In the window that appears, drag the Top40 Theory Timeliner icon onto the Applications folder, then start it from Applications or Launchpad. The app is signed and notarized by Apple, so it opens without a security warning. Afterwards you can eject the disk image. Timeliner projects get their own icon in the Finder and open with a double-click; a Mac can take until its next restart to show the new icon.</p>
+    <p><strong>Mac.</strong> Open the <code>.dmg</code> file. In the window that appears, drag the Top40 Theory Timeliner icon onto the Applications folder, then start it from Applications or Launchpad. The app is signed and notarized by Apple, so it opens without a security warning. Afterwards you can eject the disk image. Timeliner projects get their own icon in the Finder and open with a double-click; a Mac can take until its next restart to show the new icon. The Timeliner needs macOS 13 (Ventura) or newer.</p>
     <div class="note"><strong>On a Mac.</strong> Wherever this manual shows <kbd>Ctrl/Cmd</kbd>, press <kbd>Cmd</kbd>; for <kbd>Alt/Option</kbd>, press <kbd>Option</kbd>. The big <kbd>delete</kbd> key counts as Backspace, so it <em>merges</em> bubbles; <kbd>fn</kbd>+<kbd>delete</kbd> or <kbd>Cmd</kbd>+<kbd>delete</kbd> removes them. Right-click means Control-click or a two-finger click.</div>
+    <p><strong>Files in protected folders.</strong> macOS guards Documents, Downloads, Desktop and iCloud Drive. The first time the Timeliner opens a project or song there on its own (from Open Recent, or the song a project uses), macOS asks for permission: click <em>Allow</em>. If the answer was no, the Timeliner says so and offers <em>Choose Project…</em> or <em>Choose Songs…</em>, which opens the file in a dialog; macOS always allows a file you pick yourself. To allow a whole folder later, open System Settings → Privacy &amp; Security → Files &amp; Folders and switch it on for the Timeliner.</p>
     <h3>Updates</h3>
     <p>Once a day, when it starts, the Timeliner quietly checks whether a newer version is out. If there is one, a <strong>Version&nbsp;… is available</strong> button appears at the bottom right of the window: click it to open the download page, then install the new version over the old one (on a Mac, drag it to Applications and choose <em>Replace</em>). Your projects, settings and label sets stay as they are. To check yourself, use Help → <em>Check for Updates</em>; on a Mac it sits in the Top40 Theory Timeliner menu, next to About. Help → <em>Check for Updates Automatically</em> switches the daily check off. The app never downloads or installs anything by itself.</p>
   </section>
@@ -188,7 +189,7 @@
     <h2 class="sec"><span class="idx">2.</span>Getting started</h2>
     <p class="lede">A project is one song and everything you mark on it. The app opens filling the screen, and the timeline grows to fill the window whenever you resize it. Here is the whole loop, start to finish.</p>
     <ol class="steps">
-      <li><strong>Add a song.</strong> A new project shows a <em>Drag and drop audio here</em> sign: drop the file on it, or click the sign to browse for one. <kbd>Ctrl/Cmd</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> (File → Add audio track) works too. On Windows you can also right-click an audio file and open it with the Timeliner. WAV, MP3, FLAC, OGG and AIFF all work. The song loads as one bubble spanning its full length, on a layer named after the song, and a project started from a song saves into that song's own folder by default.</li>
+      <li><strong>Add a song.</strong> A new project shows a <em>Drag and drop audio here</em> sign: drop the file on it, or click the sign to browse for one. <kbd>Ctrl/Cmd</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> (File → Add audio track) works too. On Windows you can also right-click an audio file and open it with the Timeliner. WAV, MP3, M4A/AAC, FLAC, OGG and AIFF all work, and so does the sound of an MP4 video. M4A covers phone voice notes and songs bought on the iTunes Store; songs downloaded with an Apple Music subscription are copy-protected and won't open. The song loads as one bubble spanning its full length, on a layer named after the song, and a project started from a song saves into that song's own folder by default.</li>
       <li><strong>Play and mark.</strong> Press <kbd>Space</kbd> (or the green Play button at the top left) to play, then tap <kbd>B</kbd> at each boundary you hear. The first tap ends the opening bubble and starts the next; keep tapping through the song.</li>
       <li><strong>Name what you marked.</strong> New bubbles start blank. Double-click a bubble to name it, press <kbd>F2</kbd> or <kbd>Ctrl/Cmd</kbd>+<kbd>R</kbd>, or select it and click a label in the Labels panel.</li>
       <li><strong>Save.</strong> <kbd>Ctrl/Cmd</kbd>+<kbd>S</kbd>. The title bar shows a <strong>*</strong> whenever there is unsaved work, and the app asks before you close with changes.</li>
@@ -202,7 +203,7 @@
     <p>From left to right: the <strong>Play</strong> button (a green triangle; while the song plays it becomes a dark square that stops it), the <strong>Hearing:</strong> drop-down for the track you are listening to (§4), the <strong>Project notes</strong> button (§17), the song overview, and the time.</p>
     <p>The <strong>song overview</strong> is a thin waveform of the whole song, with the playhead on it and a box around the part the timeline is showing. Click anywhere on it to jump there. Drag the box to scroll the timeline, or drag the box's left or right edge to zoom: a narrower box is a closer look. Double-click the overview to see the whole song again.</p>
     <h3>Zooming and scrolling</h3>
-    <p>Besides the overview, <kbd>+</kbd> and <kbd>-</kbd> zoom in and out around the playhead, so it stays where it is (the <kbd>=</kbd> key works for zooming in too, no Shift needed). <kbd>Ctrl/Cmd</kbd> with the mouse wheel or a trackpad scroll zooms around the pointer, and <kbd>Ctrl/Cmd</kbd>+<kbd>0</kbd> fits the whole song (or the current excerpt) to the window.</p>
+    <p>Besides the overview, <kbd>+</kbd> and <kbd>-</kbd> zoom in and out around the playhead, so it stays where it is (the <kbd>=</kbd> key works for zooming in too, no Shift needed). <kbd>Ctrl/Cmd</kbd> with the mouse wheel or a trackpad scroll zooms around the pointer, as far as you scroll: a notch of a mouse wheel zooms 25%, and a slow trackpad swipe zooms a little at a time, and <kbd>Ctrl/Cmd</kbd>+<kbd>0</kbd> fits the whole song (or the current excerpt) to the window.</p>
     <h3>Panels along the bottom or at the sides</h3>
     <p>The panels start out along the bottom of the window, side by side, with the timeline standing right on top of them: its top layer highest, each new layer pushing the rest upward. The top of the screen stays clear, which is handy when a face cam covers that corner while you record or teach. View → Panels → <em>Sides</em> switches to the classic layout, with Labels and Shortcuts on the left and Layers and Bubble on the right; <em>Bottom</em> switches back. The app remembers your choice.</p>
     <p>Along the bottom, drag the line between the timeline and the panels to make the panels taller or shorter. Give them enough height and each panel switches to its tall shape, the one it has at the side of the window, leaving more width for the others. The app remembers the height you leave them at. On a laptop the panels start out taller, since a new project's timeline needs little room.</p>
@@ -219,8 +220,10 @@
 
   <section id="playback">
     <h2 class="sec"><span class="idx">4.</span>Playback &amp; two tracks</h2>
-    <p><kbd>Space</kbd> stops playback if the song is playing. When it's stopped, <kbd>Space</kbd> plays from the start of the selected bubble; with nothing selected, it goes back to where you last started playing, so you can hear the same passage again and again. If you've moved the playhead yourself since then, it plays from there instead. <kbd>Shift</kbd>+<kbd>Space</kbd> always plays and pauses from wherever the playhead is. The Play button in the top bar does the same as <kbd>Space</kbd>.</p>
+    <p><kbd>Space</kbd> stops playback if the song is playing. When it's stopped, <kbd>Space</kbd> plays from the start of the selected bubble, unless you've moved the playhead yourself since selecting it: then it plays from the playhead, and comes back there each time until you select something new. With nothing selected, it goes back to where you last started playing, so you can hear the same passage again and again. If you've moved the playhead yourself since then, it plays from there instead. <kbd>Shift</kbd>+<kbd>Space</kbd> always plays and pauses from wherever the playhead is. The Play button in the top bar does the same as <kbd>Space</kbd>.</p>
     <p><strong>Moving the playhead.</strong> Click an empty spot on the timeline, click or drag along the ruler, or grab the playhead line itself (away from any bubble) and drag it. Clicking the song overview in the top bar works too. Clicking a bubble while the song is playing jumps straight to its start — the fastest way to compare two phrases back to back.</p>
+    <p><strong>Looping a passage.</strong> Select the bubbles you want on repeat and press <kbd>J</kbd> (Navigate → Loop selected bubbles). Playback runs from the first one's start to the last one's end and jumps back with no gap. A faint band marks the loop on the timeline, and a bar under the song overview. The loop stays put while you select and edit other things; press <kbd>J</kbd> again to turn it off.</p>
+    <p><strong>Back to the start.</strong> <kbd>Home</kbd> clears the selection and puts the playhead at the start: of the loop while one is on, of the excerpt in excerpt view, otherwise of the song. If the song is playing, it carries on from there. On a Mac laptop, press <kbd>fn</kbd>+<kbd>←</kbd>.</p>
     <h3>Loading a vocal and an instrumental</h3>
     <p>Add a second file the same way you added the first, or drop it onto the window and choose <em>Add to this project as a track</em>. The <strong>Hearing:</strong> dropdown in the top bar shows which track you are listening to, and <kbd>T</kbd> flips between them without the playhead skipping a beat — useful for hearing exactly where the vocal sits against the track. If two files were recorded at different sample rates, the app matches them automatically. File → <em>Remove current audio track</em> takes one out again.</p>
   </section>
@@ -469,8 +472,10 @@
       <caption>Playback &amp; navigation</caption>
       <thead><tr><th>Key</th><th>Action</th></tr></thead>
       <tbody>
-        <tr><td><kbd>Space</kbd></td><td>Play / stop — from the selected bubble, else back to where you last started</td></tr>
+        <tr><td><kbd>Space</kbd></td><td>Play / stop — from the selected bubble (or the playhead, if you moved it since), else back to where you last started</td></tr>
         <tr><td><kbd>Shift</kbd>+<kbd>Space</kbd></td><td>Play / pause from the playhead</td></tr>
+        <tr><td><kbd>J</kbd></td><td>Loop the selected bubbles on / off</td></tr>
+        <tr><td><kbd>Home</kbd></td><td>Clear the selection and go to the start</td></tr>
         <tr><td><kbd>→</kbd> / <kbd>←</kbd></td><td>Next / previous bubble</td></tr>
         <tr><td><kbd>Enter</kbd></td><td>Jump playhead to the selected bubble</td></tr>
         <tr><td><kbd>T</kbd></td><td>Switch the track you're hearing</td></tr>
@@ -593,7 +598,7 @@
 
 
 <footer>
-  Top40 Theory Timeliner · User Manual · Version 2.3 · <a href="https://top40theory.com">top40theory.com</a>
+  Top40 Theory Timeliner · User Manual · Version 2.4 · <a href="https://top40theory.com">top40theory.com</a>
 </footer>
 
 </body>
