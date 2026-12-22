@@ -89,10 +89,11 @@ The Timeliner isn't made by or affiliated with Variations.
 
 ### Can I share a project with someone?
 
-Yes. Send them the project file (.t40t) along with the audio. A project remembers
-where the audio was on your computer, so on theirs the app will say it couldn't load
-the audio. They drag the song onto the window and choose **Add to this project as a
-track**. You should both be on the latest version (**Help > Check for Updates**).
+Yes. **File > Save a copy with audio included** writes one .t40t file with the song
+inside, so it opens with its audio on their computer too (they need 2.5 or later). If
+the file is large, share it as a Google Drive or Dropbox link. A plain project file
+opens without the song: the app looks for it by name, and otherwise asks them where it
+is. You should both be on the latest version (**Help > Check for Updates**).
 
 ### Does it use AI?
 
