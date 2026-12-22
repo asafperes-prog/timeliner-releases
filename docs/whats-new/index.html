@@ -96,7 +96,7 @@
     <span class="mark">TOP40 THEORY</span>
     <h1>What's New</h1>
     <p>How the Timeliner extends the Variations Audio Timeliner that inspired it — rebuilt on a more flexible foundation for analyzing pop songs.</p>
-    <div class="meta">Version 2.4 · Windows &amp; macOS · top40theory.com</div>
+    <div class="meta">Version 2.5 · Windows &amp; macOS · top40theory.com</div>
     <div class="weblinks web-only"><a href="../manual/">User manual</a></div>
   </div>
 </header>
@@ -105,6 +105,29 @@
   <p class="intro">The original Variations Audio Timeliner is a wonderful tool for mapping a recording as nested bubbles over time. This app keeps that idea at its core and rebuilds around it, with a data model flexible enough for a few things the original couldn't do. Below is what changed, grouped by what it lets you do.</p>
 
   <div class="feat" style="border-top:none;">
+    <h2>Added in 2.5 <span class="tag new">UPDATE</span></h2>
+    <p>Melodies straight from MIDI, a key for every song, and projects that travel with their audio.</p>
+    <h3>Notes and melody</h3>
+    <ul>
+      <li><strong>Import MIDI notes.</strong> File → <em>Import MIDI notes…</em> turns a MIDI file, like Melodyne's export of a vocal or a clip from your DAW, into a note track: the rhythm on the beat grid and the pitches as scale degrees, on a new layer or one you already have. No more tapping and typing a melody that already exists.</li>
+      <li><strong>Phrase bubbles from the melody.</strong> The import can also make the phrase bubbles, wherever the melody rests: touching, each starting on the beat its phrase starts on, the way you'd cut them by hand, or over the notes only, with the rests between phrases left empty.</li>
+      <li><strong>A key for every song.</strong> Edit → <em>Key and scale degrees…</em> gives the song a key. A melody in a minor key takes the minor scale's shape on the contour, and changing the key later moves the notes with it.</li>
+      <li><strong>Number degrees your way.</strong> Choose pop style (<em>b3</em>, <em>b6</em> and <em>b7</em> in minor) or key-signature style (the scale's own numbers, with <em>n</em>, <em>#</em> or <em>b</em> as written on the staff). It's your own setting, not the project's, so a teacher and a student can read the same project each their own way. A minor key can also be numbered from its relative major.</li>
+    </ul>
+    <h3>Projects and songs</h3>
+    <ul>
+      <li><strong>Send a project with its song.</strong> File → <em>Save a copy with audio included…</em> writes one <em>.t40t</em> file that carries the songs too, so a student or co-writer hears the song the moment they open it.</li>
+      <li><strong>Songs found by name.</strong> When a project's song isn't where the project says, because it was made on another computer or the song has moved, the app looks for it by name next to the project and in your audio folders. If it can't find it, it asks: find the song, remove the track, or leave it for now.</li>
+    </ul>
+    <h3>Bubbles</h3>
+    <ul>
+      <li><strong>Paste onto another layer.</strong> <em>Shift+V</em> pastes a copy onto the active layer instead of the one it came from: the phrases on your lyrics layer onto a melody layer, say. Leave the copied bubbles selected and it lands at the same times.</li>
+      <li><strong>Hidden bubbles you can still find.</strong> Hidden bubbles show as faint dashed outlines. Click one to read its notes, and right-click it (or press <em>H</em>) to show it again; right-click any bubble to hide it. Outlines never show in an export, and View → <em>Show hidden bubbles as outlines</em> turns them off.</li>
+    </ul>
+    <p><strong>Sharing projects.</strong> A 2.5 project opens in 2.4 just as it is, with three exceptions: one saved with its audio included doesn't open there, 2.4 shows a minor-key melody with the minor scale's own numbers (<em>3</em> for <em>b3</em>), and saving the project in 2.4 loses its key.</p>
+  </div>
+
+  <div class="feat">
     <h2>Added in 2.4 <span class="tag new">UPDATE</span></h2>
     <p>A loop for hearing a passage on repeat, M4A files, and smoother going on a Mac.</p>
     <ul>
